@@ -1,3 +1,5 @@
+import asyncio
+asyncio.set_event_loop(asyncio.new_event_loop())
 import datetime, requests, edge_tts
 from telegram import Update
 from telegram.ext import ApplicationBuilder, MessageHandler, CommandHandler, filters, ContextTypes
